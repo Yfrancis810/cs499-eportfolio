@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Yanika Francis's CS 499 computer science ePortfolio, featuring mobile software design, algorithms, databases, and information security.">
+  <title>Yanika Francis | Computer Science ePortfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Yanika Francis ePortfolio home">YF<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#assessment">About</a>
+        <a href="#artifacts">Artifacts</a>
+        <a href="#review">Code review</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">CS 499 · Computer Science · Information Security</p>
+        <h1>Yanika Francis</h1>
+        <p class="hero-lede">I build software with the people who use it, the data it depends on, and the security risks it needs to withstand in mind.</p>
+        <p class="hero-note">This portfolio brings together my growth in Android development, database design, algorithms, and information security.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#artifacts">Explore my work</a>
+          <a class="button button-outline" href="documents/professional-self-assessment.docx">Download self-assessment</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="Portfolio focus areas">
+        <p class="card-kicker">My focus</p>
+        <h2>Build it. Test it. Protect it.</h2>
+        <ul class="focus-list">
+          <li><span>01</span> Software design</li>
+          <li><span>02</span> Algorithms and data structures</li>
+          <li><span>03</span> Databases and security</li>
+        </ul>
+        <p class="small-muted">A work in progress prepared for final review and publication.</p>
+      </aside>
+    </section>
+
+    <section class="outcome-strip" aria-label="Course outcome themes">
+      <div class="wrap outcome-inner">
+        <span>Collaboration</span>
+        <span>Communication</span>
+        <span>Algorithmic thinking</span>
+        <span>Industry practices</span>
+        <span>Security mindset</span>
+      </div>
+    </section>
+
+    <section class="section wrap" id="assessment">
+      <div class="section-heading">
+        <p class="eyebrow">Introduction</p>
+        <h2>Professional self-assessment</h2>
+        <p class="section-intro">How my coursework, work experience, and capstone projects shape the engineer I want to become.</p>
+      </div>
+      <article class="prose assessment">
+        <h3>Where I am headed</h3>
+        <p>As I finish the Computer Science program with an information-security focus, I am aiming toward cybersecurity engineering. My experience in desktop support has shown me how closely software, networks, and security affect one another. I have worked with tools such as CrowdStrike and alongside networking colleagues, and that experience motivates me to understand not only how a system works but also how it can fail and how to protect it. I am preparing for the CompTIA Security+ certification, and I hope to continue into graduate study in cybersecurity engineering. My longer-term goal is to take on technical leadership as my experience grows.</p>
+
+        <h3>Working with people and communicating technical ideas</h3>
+        <p>Good computing work depends on more than an individual writing code. In desktop support, I have to listen to what a user is experiencing, gather details, and communicate useful information to other technical staff. Working alongside the networking team has helped me see why shared context matters: a user describes the impact, while technical teams investigate different parts of the system. I want to keep improving at asking clear questions, explaining trade-offs without unnecessary jargon, and making room for the people who will use or maintain a solution.</p>
+        <p>I have also practiced communicating technical work through class presentations and project documentation. One project I enjoyed was building a game and preparing a presentation to explain what I made. In my Android work, input messages and optional-permission explanations are small but practical examples of communicating with users at the point where they need information. For employers and instructors, I have organized this portfolio so the project purpose, changes, evidence, and limitations are visible without requiring the reader to infer them from a folder of code.</p>
+
+        <h3>How the program strengthened my technical foundation</h3>
+        <p>Coursework has helped me connect programming concepts to the systems around them. I have worked with Python, JavaScript, C++, Android development, and Cisco Packet Tracer. In algorithms and data structures, the binary search tree project helped me reason about how a tree organizes records and how its height affects search cost. Measuring 12,021 nodes at height 44 also reminded me that choosing a data structure is not the same as proving every input will perform well; the implementation is not self-balancing, and I need to be honest about that trade-off.</p>
+        <p>The Android app began as a screen-flow prototype with sample data, then grew into a data-backed inventory application with account handling and CRUD behavior. Its interface, ViewModels, Room entities, DAOs, migrations, and tests each have a different role. Working through a schema change taught me to account for existing records rather than think only about a new installation. I also learned that testing the validator is not the same as testing a database migration end to end; that is one area I would strengthen in a production version.</p>
+
+        <h3>Security mindset and professional responsibility</h3>
+        <p>My information-security coursework and work experience have changed the questions I ask when I build software. I now think about what data is stored, who can reach it, what happens when input is invalid, and whether a convenience feature asks for more access than it needs. In the inventory app, I replaced a fast unsalted password hash with PBKDF2-HMAC-SHA256 and a unique random salt, added validation, and made text alerts opt-in through a user-configured recipient. Those are improvements, not proof that the app is fully secure.</p>
+        <p>Reviewing the migration also exposed a gap: older user records receive an empty salt, and the current login flow rejects accounts without one. The data rows remain, but existing users need a safe recovery path. I am including this limitation instead of describing the change as complete. I would add a tested credential-recovery flow, per-user inventory ownership, migration tests, and stronger error handling before calling the application ready for real users. That habit of checking what could go wrong—and stating what I have not yet solved—is part of the security mindset I want to bring to my career.</p>
+
+        <h3>How the artifacts fit together</h3>
+        <p>The three artifacts show different parts of the work I want to do. The IT Inventory Tracker demonstrates mobile software design, data validation, account handling, and database evolution. Its database enhancement focuses on schema versioning, indexing, and queries. The C++ auction program shows how I use a binary search tree to organize, search, and remove records, and how measurement can reveal a data-structure trade-off. Together they show that I can build a user-facing application, reason about data organization, and explain the consequences of technical choices. They also show areas I am still developing, including database migration testing, account recovery, and balancing a search tree.</p>
+
+        <h3>Closing reflection</h3>
+        <p>The Computer Science program has helped me connect hands-on technology experience to the principles behind it. I have become more deliberate about design, testing, security, and explaining my decisions. My next step is to keep building those skills through security-focused work, certification study, and continued learning. I want to contribute as an engineer who can collaborate across roles, write software people can understand, and treat privacy and reliability as part of the design rather than a final checklist.</p>
+        <p class="doc-download"><a href="documents/professional-self-assessment.docx">Download the Word version of my self-assessment</a></p>
+      </article>
+    </section>
+
+    <section class="artifacts-section" id="artifacts">
+      <div class="wrap section">
+        <div class="section-heading">
+          <p class="eyebrow">Selected work</p>
+          <h2>Three artifacts, one connected story</h2>
+          <p class="section-intro">Each project shows a different part of my computer science practice. Original and enhanced project archives are available below.</p>
+          <p class="doc-download"><a href="verification.txt">View technical verification results</a></p>
+        </div>
+
+        <article class="artifact-card" id="software">
+          <div class="artifact-topline"><span class="number">01</span><span class="tag">Software design and engineering</span></div>
+          <h3>IT Inventory Tracker</h3>
+          <p class="artifact-summary">A mobile inventory app that grew from a screen-flow prototype into a data-backed application with account handling, persistent inventory, validation, and optional low-stock alerts.</p>
+          <div class="tech-row"><span>Kotlin</span><span>Jetpack Compose</span><span>Room / SQLite</span><span>JUnit</span></div>
+          <div class="two-col">
+            <div>
+              <h4>Original prototype</h4>
+              <ul>
+                <li>Login and account buttons navigated to the inventory screen without authenticating.</li>
+                <li>The inventory screen showed three hard-coded sample items held in Compose state.</li>
+                <li>The add-item form returned to the inventory without saving; the SMS demo used a fixed number.</li>
+              </ul>
+            </div>
+            <div class="evidence">
+              <h4>Enhanced application</h4>
+              <p>I added real registration and login, persistent Room/SQLite storage, inventory create/update/delete flows, and low-stock alerts. I then strengthened password storage, validation, migration handling, and optional SMS permission behavior. The versioned database work is described in the database artifact below.</p>
+            </div>
+          </div>
+          <details class="narrative code-comparison">
+            <summary>View a small before-and-after code comparison</summary>
+            <div class="code-grid">
+              <figure>
+                <figcaption>Original login button: navigation only</figcaption>
+                <pre><code>onClick = {
+    navController.navigate("inventory")
+}</code></pre>
+              </figure>
+              <figure>
+                <figcaption>Enhanced registration: salted credential persisted</figcaption>
+                <pre><code>val salt = PasswordHasher.createSalt()
+val newUser = User(
+    username = normalizedUsername,
+    passwordHash = PasswordHasher.hash(password, salt),
+    passwordSalt = salt
+)
+userDao.insert(newUser)</code></pre>
+              </figure>
+            </div>
+            <p class="small-muted">The first excerpt is from the original LoginScreen. The second is from the enhanced LoginViewModel. Full project source is available in the linked archives.</p>
+          </details>
+          <div class="two-col">
+            <div>
+              <h4>What changed</h4>
+              <ul>
+                <li>Replaced the prototype’s static inventory and no-op save flow with real account and inventory behavior.</li>
+                <li>Replaced a fast SHA-256 password hash with PBKDF2-HMAC-SHA256 and a unique random salt.</li>
+                <li>Added a version 2-to-3 Room migration and a unique username index.</li>
+                <li>Validated account and inventory input; made the SMS recipient configurable and SMS permission optional.</li>
+                <li>Added focused unit tests for inventory validation.</li>
+              </ul>
+            </div>
+            <div class="evidence">
+              <h4>Evidence and limitation</h4>
+              <p>I independently ran <code>./gradlew --offline --no-daemon testDebugUnitTest</code> on the enhanced version 4 project with JDK 24; the build and unit tests passed. The test suite covers validation, but it does not include a database-migration instrumentation test. The current login flow rejects accounts with an empty password salt, which the version 2-to-3 migration assigns to existing users. A safe legacy-account recovery path and a migration test remain necessary.</p>
+            </div>
+          </div>
+          <div class="download-row">
+            <a class="button button-small button-outline" href="downloads/android-original-software.zip">Original software project</a>
+            <a class="button button-small button-primary" href="downloads/android-enhanced-software.zip">Enhanced software project</a>
+            <a class="text-link" href="documents/software-design-narrative.docx">Narrative (Word)</a>
+          </div>
+          <details class="narrative">
+            <summary>Read the software design narrative</summary>
+            <div class="prose">
+              <h4>Artifact and purpose</h4>
+              <p>My artifact is the IT Inventory Tracker, an Android project I first built for CS 360 in December 2025. The original submission was a screen-flow prototype: the login and account buttons navigated to the inventory without authenticating, the inventory contained three hard-coded sample items in Compose state, and the add-item screen returned to the list without saving. The project also included an SMS permission demonstration with a fixed phone number.</p>
+              <p>As I developed the project further, I turned it into an application with registration and login, persistent inventory, create/update/delete operations, and low-stock alerts. The enhanced version uses Jetpack Compose for screens, ViewModels for app logic, Room with SQLite for storage, and Kotlin Flow to update the inventory view. I chose it because the progression shows how software design means making the whole feature work, not only drawing the screen.</p>
+              <h4>What I changed</h4>
+              <p>The software-design enhancement moved beyond the original prototype. I added account handling and database-backed inventory behavior, then replaced a fast SHA-256 password hash with PBKDF2-HMAC-SHA256 using a random 16-byte salt for each account and 120,000 iterations. Registration and login now use the salted hash. I also moved the database from version 2 to version 3, adding a password-salt field and a unique username index.</p>
+              <p>I added validation for usernames, passwords, item names, and quantities so blank or out-of-range values are not silently saved. I removed the fixed SMS recipient and let the user provide a number. The app explains that SMS alerts are optional, and telephony hardware is not required just to use the app. Unit tests cover inventory validation boundaries.</p>
+              <h4>What I learned and what remains</h4>
+              <p>The biggest lesson was that a security change can reach across the whole application. Password storage was not just a hashing-function edit: it affected registration, login, the user record, and the database migration. I also learned to treat migration behavior as part of the feature, not as background database work. The submitted project notes report that the unit-test task passed with JDK 17.</p>
+              <p>I found one important limitation while reviewing the final code. The version 2-to-3 migration gives existing users an empty password-salt value, while the login code accepts only accounts with a non-empty salt. The rows remain in the database, but existing version 2 accounts cannot sign in through the current login flow. I have not implemented a safe credential-recovery or re-enrollment path, so I would not describe this migration as preserving account access. Before this app is treated as production-ready, I would add a user-safe recovery plan and a migration test that covers an existing account.</p>
+              <p>I did not have a specific instructor comment about this code change recorded in the materials I reviewed. I used the code-review findings and test cases to guide the work, and I would incorporate instructor feedback into the next revision rather than claim feedback I cannot document.</p>
+              <h4>Course outcome alignment</h4>
+              <p>This artifact strongly supports the outcome about implementing useful computing solutions with appropriate software-engineering practices: the app separates interface, application logic, and persistence, and it includes validation, a migration, and unit tests. It also provides meaningful, but not complete, evidence for the security outcome through salted password hashing, input checks, and optional SMS permissions. The legacy-account issue is a security and reliability gap that still needs a deliberate fix.</p>
+              <p>The user-facing validation and permission messages support clear communication, and the app demonstrates some algorithmic decision-making through its validation rules. It offers limited direct evidence of collaboration or stakeholder decision-making on its own; I address those outcomes through my work experience and the way I explain the portfolio to different audiences.</p>
+              <p class="doc-download"><a href="documents/software-design-narrative.docx">Download this narrative as a Word document</a></p>
+            </div>
+          </details>
+        </article>
+
+        <article class="artifact-card" id="algorithms">
+          <div class="artifact-topline"><span class="number">02</span><span class="tag">Algorithms and data structures</span></div>
+          <h3>Auction Bid Binary Search Tree</h3>
+          <p class="artifact-summary">A C++ console program that loads auction bids from CSV and stores, searches, removes, and displays records by bid ID.</p>
+          <div class="tech-row"><span>C++17</span><span>Binary search tree</span><span>CSV parsing</span><span>Command-line testing</span></div>
+          <div class="two-col">
+            <div>
+              <h4>What changed</h4>
+              <ul>
+                <li>Rejects duplicate IDs and rows missing required fields or containing negative amounts.</li>
+                <li>Checks file access and menu input; asks for the bid ID to find or remove.</li>
+                <li>Reports node count and tree height to make the data structure easier to evaluate.</li>
+              </ul>
+            </div>
+            <div class="evidence">
+              <h4>Verified run</h4>
+              <p>I compiled the supplied enhanced source with C++17 and warning flags, then ran it with the supplied CSV. It loaded <strong>12,021 nodes</strong> and reported a height of <strong>44</strong>. The tree is not self-balancing, so height and operation time can vary with input order.</p>
+            </div>
+          </div>
+          <div class="download-row">
+            <a class="button button-small button-primary" href="downloads/binary-search-tree-original-and-enhanced.zip">Original and enhanced source</a>
+            <a class="text-link" href="documents/algorithms-narrative.docx">Narrative (Word)</a>
+          </div>
+          <details class="narrative">
+            <summary>Read the algorithms and data structures narrative</summary>
+            <div class="prose">
+              <h4>Artifact and purpose</h4>
+              <p>This artifact is a C++ program that loads auction bids from a CSV file and stores them in a binary search tree by bid ID. I first created it for CS 300 in 2026. A user can load the file, display bids in order, search for a bid, remove one, and view how long loading or searching takes.</p>
+              <p>I selected it because the tree is central to how the program works. Insert, search, removal, and in-order traversal give me a concrete way to explain how a data structure changes the way records are organized and retrieved.</p>
+              <h4>Enhancements and evidence</h4>
+              <p>I kept the binary search tree and made the program safer to use. The enhanced version skips duplicate bid IDs, checks for missing IDs and titles and negative amounts, reports a file-open error, and prompts for the ID to search for or remove. It also checks menu input and reports the node count and tree height.</p>
+              <p>I compiled the submitted enhanced source with C++17, -Wall, -Wextra, and -pedantic; it produced no warnings. I then ran it with the supplied monthly-sales CSV. The program loaded 12,021 nodes and reported a height of 44. This verifies the actual menu and statistics output, but it is not a benchmark comparing the enhanced version with the original.</p>
+              <h4>Reflection and trade-offs</h4>
+              <p>This work helped me see why a data structure should be evaluated as well as implemented. For a tree of height h, search, insertion, and removal take time proportional to h; a balanced tree keeps h much smaller than the number of records, while a highly skewed tree can make those operations linear. This implementation is not self-balancing. The measured height of 44 is useful information about this particular input, but it does not guarantee similar performance for other CSV files.</p>
+              <p>The duplicate check adds an extra search before insertion. I accepted that cost to keep bid IDs unique, but a future version could combine the check and insertion into one traversal. I would also replace the current atof-based amount conversion with strict parsing so malformed numbers cannot quietly become zero. These are useful next steps, not work I am claiming to have completed.</p>
+              <p>The main challenge was extending the menu without breaking the existing load, display, search, and remove options. I tested the full CSV and the new statistics output. I did not find a recorded instructor comment specific to this enhancement; I used the code review and my test runs as feedback and would use any instructor notes to refine the next version.</p>
+              <h4>Course outcome alignment</h4>
+              <p>The strongest alignment is the outcome about designing and evaluating computing solutions using algorithmic principles. The tree organizes bid IDs, the traversal returns them in sorted order, and height makes one performance characteristic visible. Input checks and clearer prompts also support reliable software and communication. The project provides only limited direct evidence of teamwork or security; it is a local console application and is not designed to handle sensitive account data. Those outcomes are addressed elsewhere in my portfolio and self-assessment.</p>
+              <p class="doc-download"><a href="documents/algorithms-narrative.docx">Download this narrative as a Word document</a></p>
+            </div>
+          </details>
+        </article>
+
+        <article class="artifact-card" id="databases">
+          <div class="artifact-topline"><span class="number">03</span><span class="tag">Databases</span></div>
+          <h3>Inventory Database Enhancement</h3>
+          <p class="artifact-summary">A versioned Room/SQLite schema update that adds inventory metadata, indexes, and database-side queries to the Android application.</p>
+          <div class="tech-row"><span>Room</span><span>SQLite</span><span>Schema migration</span><span>DAO / Flow</span></div>
+          <div class="two-col">
+            <div>
+              <h4>What changed</h4>
+              <ul>
+                <li>Upgraded the inventory database from version 3 to version 4.</li>
+                <li>Added category and creation time, with defaults for existing inventory rows.</li>
+                <li>Added indexes and DAO queries for search, low-stock items, and item counts.</li>
+                <li>Extended unit validation coverage for categories and quantities.</li>
+              </ul>
+            </div>
+            <div class="evidence">
+              <h4>Evidence and next test</h4>
+              <p>I independently ran <code>./gradlew --offline --no-daemon testDebugUnitTest</code> against the enhanced version 4 project with JDK 24; compilation and unit tests passed. The included tests cover validation; an instrumentation test that migrates a real version 3 database is still needed.</p>
+            </div>
+          </div>
+          <div class="download-row">
+            <a class="button button-small button-outline" href="downloads/android-original-database.zip">Original database project</a>
+            <a class="button button-small button-primary" href="downloads/android-enhanced-database.zip">Enhanced database project</a>
+            <a class="text-link" href="documents/database-narrative.docx">Narrative (Word)</a>
+          </div>
+          <details class="narrative">
+            <summary>Read the database narrative</summary>
+            <div class="prose">
+              <h4>Artifact and purpose</h4>
+              <p>The IT Inventory Tracker is an Android application I created in CS 360 in December 2025. It uses Jetpack Compose for the interface, ViewModels for application logic, and Room with SQLite for local storage. Users can register and sign in, add or update inventory, delete and search items, and receive optional low-stock SMS alerts.</p>
+              <p>I chose the app for the database enhancement because it shows how user input moves through validation and application logic before it is saved. It also gave me a real reason to think about schema changes, query behavior, and keeping existing inventory records available.</p>
+              <h4>Database enhancement</h4>
+              <p>I upgraded the Room database from version 3 to version 4. The migration adds category and creation-time fields to inventory items, assigns safe defaults to existing rows, and creates indexes on name, category, and quantity. The InventoryDao now provides name search, low-stock results, and an item count, so the app can ask the database for the results it needs instead of loading every item and filtering the full list in the UI.</p>
+              <p>I connected category validation and creation-time handling to the add and update flows. I also extended unit tests for category and quantity rules. I independently ran <code>./gradlew --offline --no-daemon testDebugUnitTest</code> against the enhanced version 4 archive with JDK 24; the build and unit tests passed. The tests cover the validator; the project does not include an instrumentation test that upgrades a real version 3 database, so migration behavior remains an important area for additional verification.</p>
+              <h4>Reflection and remaining work</h4>
+              <p>I learned that adding columns is only one part of a database change. Existing rows need valid defaults, old app versions need a supported migration path, and query responsibilities should stay separate from screen code. I used a migration rather than rebuilding the database, because deleting and recreating it would discard existing inventory. The indexes and DAO queries make the data path clearer, but indexes also add storage and write work; if I continued this project, I would use profiling to decide whether each index is helping.</p>
+              <p>The most difficult part was keeping the existing schema usable while adding fields. I used the migration and source review to check that old inventory rows receive defaults. I did not have a specific instructor comment about the database change in the materials I reviewed, so I am not attributing the design to an undocumented suggestion. A migration test, and a foreign key connecting items to their account, are reasonable next steps.</p>
+              <p>The earlier version 2-to-3 credential migration also has a known limitation described in my software-design narrative: it does not provide a safe way for an existing account with an empty migrated salt to sign in. The version 3-to-4 database work preserves inventory rows, but it does not resolve that separate account-recovery issue.</p>
+              <h4>Course outcome alignment</h4>
+              <p>This enhancement strongly supports the outcome about implementing useful solutions with appropriate techniques: it uses a versioned schema, a data-preserving migration, indexes, parameterized Room queries, validation, and reactive Flow data access. It partially supports the security outcome by protecting data integrity and avoiding destructive migration behavior, but it is not a complete security solution. The app still needs stronger account-to-inventory isolation and migration tests. Clearer DAO boundaries and user-visible search behavior support communication and maintainability; this database artifact alone does not demonstrate collaborative work.</p>
+              <p class="doc-download"><a href="documents/database-narrative.docx">Download this narrative as a Word document</a></p>
+            </div>
+          </details>
+        </article>
+      </div>
+    </section>
+
+    <section class="section wrap" id="review">
+      <div class="section-heading">
+        <p class="eyebrow">Milestone evidence</p>
+        <h2>Code review video</h2>
+      </div>
+      <div class="status-panel">
+        <span class="status-label">Captioned code-review video</span>
+        <p>This visual walkthrough reviews the supplied original and enhanced project archives: the Android prototype and its data flow, software-design and security changes, binary-search-tree trade-offs, the database enhancement, and remaining account-migration and testing limitations. The project ZIP downloads are available in the artifact sections above.</p>
+        <video class="review-video" controls preload="metadata" playsinline>
+          <source src="videos/cs499-code-review.webm" type="video/webm">
+          Your browser does not support WebM video. Use the download link below.
+        </video>
+        <a class="button button-primary" href="videos/cs499-code-review.webm" download>Download the code-review video</a>
+        <a class="button button-primary" href="code-review-presentation.html">View the review slides</a>
+        <a class="button button-primary" href="documents/code-review-video-script.docx">Download the recording script</a>
+      </div>
+    </section>
+
+    <section class="section wrap final-check" id="final-check">
+      <div class="section-heading">
+        <p class="eyebrow">Before final submission</p>
+        <h2>Final review items</h2>
+      </div>
+      <ul class="check-list">
+        <li><span class="check pending" aria-hidden="true">!</span><span><strong>Publish with GitHub Pages.</strong> Verify the embedded code-review video plays from the published site and submit the public URL.</span></li>
+        <li><span class="check pending" aria-hidden="true">!</span><span><strong>Review the legacy-account migration limitation.</strong> Either address it in the artifact or retain the disclosure and explain a safe recovery plan.</span></li>
+        <li><span class="check pending" aria-hidden="true">!</span><span><strong>Add migration integration evidence.</strong> The enhanced version 4 project passes the offline Android unit-test build; a test that upgrades a real version 3 database is not included in the supplied package.</span></li>
+        <li><span class="check pending" aria-hidden="true">!</span><span><strong>Read and personalize every narrative.</strong> Make sure the final wording reflects my experience and accurately describes my work.</span></li>
+      </ul>
+      <p class="small-muted">This folder is a local, GitHub Pages-ready draft. It has not been published, and no grade outcome is guaranteed.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Yanika Francis · CS 499 ePortfolio</p>
+      <p>AI-use acknowledgment: Generative AI assisted with portfolio writing and layout, and the code-review slides and recording. No synthetic student voice is used.</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
