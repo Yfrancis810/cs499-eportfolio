@@ -1,0 +1,28 @@
+CS 499 ePortfolio - Technical Verification
+Date: December 13, 2026
+
+ANDROID DATABASE ENHANCEMENT
+Archive: downloads/android-enhanced-database.zip (Room database version 4)
+Command: ./gradlew --offline --no-daemon testDebugUnitTest
+Java: JDK 24.0.1
+Result: BUILD SUCCESSFUL
+Gradle reported 25 actionable tasks executed.
+
+The unit tests cover inventory validation rules. The archive does not include an instrumentation test that migrates a real version 3 database to version 4.
+
+BINARY SEARCH TREE ENHANCEMENT
+Source: Enhanced/BinarySearchTree.cpp and Enhanced/CSVparser.cpp from the supplied milestone archive
+Compile command: g++ -std=c++17 -Wall -Wextra -pedantic BinarySearchTree.cpp CSVparser.cpp -o bst
+Compile result: exit 0; no compiler warnings
+Run input: load eBid_Monthly_Sales.csv, show tree statistics, exit
+Run result: exit 0; 12,021 nodes; height 44; no runtime errors
+
+The tree is not self-balancing. This run verifies the supplied input and reported statistics; it is not a performance comparison against the original program.
+
+CODE REVIEW VIDEO
+File: videos/cs499-code-review.webm, embedded in index.html and available as a download
+Format: WebM, VP8, 1280 x 720, 25 fps; duration 29.28 seconds
+Browser check: presentation was visible; all six slides and final slide status were verified
+Media check: full VP8 stream decoded and re-encoded to a temporary WebM; temporary file removed
+Static-site check: local HTTP response was 200 with video/webm; embedded player, download link, and five ZIP downloads were verified
+The recording is captioned visual-only, with no synthetic student voice. The integrated browser aborted local playback before loading metadata, so verify playback from the published site before submission.
